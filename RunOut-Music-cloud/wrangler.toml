@@ -1,9 +1,6 @@
-# Cloudflare Pages project configuration (read by Cloudflare when the Git repository is
-# connected, and by `wrangler pages dev` / `wrangler pages deploy`).
 name = "runout-music-demo"
-pages_build_output_dir = "dist"
-compatibility_date = "2025-06-01"
-compatibility_flags = ["nodejs_compat"]
-# The Pages Functions in /functions use only Web APIs (fetch, Request, Response, URL,
-# AbortSignal); nodejs_compat is enabled as required by the deployment checklist, but nothing
-# imports fs, path, os or child_process.
+compatibility_date = "2026-01-01"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
